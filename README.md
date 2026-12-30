@@ -10,6 +10,8 @@ Using separate customer and technician accounts, I simulated a help desk environ
 
 ## Environments and Technologies Used
 
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original-wordmark.svg" width="50" />
+
 - Jira Service Management (Cloud)
 - Windows 11
 - VMware Fusion
